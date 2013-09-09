@@ -16,4 +16,4 @@ Abstract: This talk explains why (and how) to implement polymorphism without inh
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.key)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.pdf)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.cpp)
-*   [C++Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
+*   [C++ Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
