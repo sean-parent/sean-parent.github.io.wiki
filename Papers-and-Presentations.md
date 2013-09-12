@@ -4,7 +4,7 @@ Title: C++ Seasoning
 
 Abstract: A look at many of the new features in C++ and a couple of old features you may not have known about. With the goal of correctness in mind, we'll see how to utilize these features to create simple, clear, and beautiful code. Just a little pinch can really spice things up.
 
-Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code near the end, and some optional slides that did not make that talk.
+Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code, starting on page 179 of the PDF, and some optional slides that did not make that talk.
 
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
 
