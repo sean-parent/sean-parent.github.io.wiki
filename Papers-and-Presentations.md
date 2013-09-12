@@ -1,11 +1,14 @@
-Date: 2013-03-05
+Date: 2013-09-11
 
-Title: Language Delay
+Title: C++ Seasoning
 
-Abstract: A look at how programming languages are failing to keep up with a rapidly changing hardware and business landscape. Not long ago it was clear to everyone that because of the rate at which clock speeds were doubling the industry should be optimizing for programmer productivity and let the hardware solve the performance issues. More recently both the dynamics of hardware and the business landscape have thrown these assumptions out the window and left a large vacuum in the programming language landscape. This talk takes a looks at how much things have changed and how a reset in our approach is needed.
+Abstract: A look at many of the new features in C++ and a couple of old features you may not have known about. With the goal of correctness in mind, we'll see how to utilize these features to create simple, clear, and beautiful code. Just a little pinch can really spice things up.
 
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.pdf)
+Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code near the end, and some optional slides that did not make that talk.
+
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
+
+***
 
 Date: 2013-03-06
 
@@ -17,3 +20,14 @@ Abstract: This talk explains why (and how) to implement polymorphism without inh
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.pdf)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.cpp)
 *   [C++ Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
+
+***
+
+Date: 2013-03-05
+
+Title: Language Delay
+
+Abstract: A look at how programming languages are failing to keep up with a rapidly changing hardware and business landscape. Not long ago it was clear to everyone that because of the rate at which clock speeds were doubling the industry should be optimizing for programmer productivity and let the hardware solve the performance issues. More recently both the dynamics of hardware and the business landscape have thrown these assumptions out the window and left a large vacuum in the programming language landscape. This talk takes a looks at how much things have changed and how a reset in our approach is needed.
+
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.key)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.pdf)
