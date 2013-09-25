@@ -20,7 +20,7 @@ Notes: A video of the GoingNative talk can be found at [Channel 9](http://channe
 
 ***
 
-Date: 2013-09-06
+Date: 2013-09-06  
 Updated: 2013-09-24
 
 Title: Value Semantics and Concept-based Polymorphism
