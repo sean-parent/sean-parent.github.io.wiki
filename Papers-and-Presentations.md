@@ -10,14 +10,25 @@ Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally g
 
 ***
 
-Date: 2013-03-06
+Date: 2013-09-11
+
+Title: Inheritance Is The Base Class of Evil
+
+Abstract: Implementing non-intrusive runtime polymorphic objects with value-semantics, and multiple-undo in 20 minutes.
+
+Notes: A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Inheritance-Is-The-Base-Class-of-Evil). This is an abbreviated version of the Value Semantics and Concept-based Polymorphism talk linked to below.
+
+***
+
+Date: 2013-09-06
+Updated: 2013-09-24
 
 Title: Value Semantics and Concept-based Polymorphism
 
 Abstract: This talk explains why (and how) to implement polymorphism without inheritance in C++. The talk contains many C++ tips and techniques, including many new features from C++11. During the course of that talk a key feature from Photoshop will be demonstrated and implemented.
 
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.pdf)
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value-semantics/value-semantics.key)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value_semantics/value-semantics.pdf)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.cpp)
 *   [C++ Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
 
