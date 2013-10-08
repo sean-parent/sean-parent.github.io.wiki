@@ -28,7 +28,7 @@ Title: Value Semantics and Concept-based Polymorphism
 Abstract: This talk explains why (and how) to implement polymorphism without inheritance in C++. The talk contains many C++ tips and techniques, including many new features from C++11. During the course of that talk a key feature from Photoshop will be demonstrated and implemented.
 
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value-semantics/value-semantics.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value_semantics/value-semantics.pdf)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value-semantics/value-semantics.pdf)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.cpp)
 *   [C++ Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
 
