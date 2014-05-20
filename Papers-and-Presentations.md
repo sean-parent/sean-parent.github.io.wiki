@@ -5,10 +5,8 @@ Title: Goal: Implement Complete & Efficient Types
 
 Abstract:
 
-*
-[PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
-*
-[Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
 
 ***
 
