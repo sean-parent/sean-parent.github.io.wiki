@@ -1,10 +1,24 @@
+
+Date 2014-05-14
+
+Title: Goal: Implement Complete & Efficient Types
+
+Abstract:
+
+*
+[PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
+*
+[Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
+
+***
+
 Date: 2013-09-11
 
 Title: C++ Seasoning
 
 Abstract: A look at many of the new features in C++ and a couple of old features you may not have known about. With the goal of correctness in mind, we'll see how to utilize these features to create simple, clear, and beautiful code. Just a little pinch can really spice things up.
 
-Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code, starting on page 179 of the PDF, and some optional slides that did not make that talk.
+Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. The talk is also known as "3 Goals for Better Code." A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code, starting on page 179 of the PDF, and some optional slides that did not make that talk. The extended version of the talk was also given at A9 and is available [here](https://www.youtube.com/watch?v=IzNtM038JuI). 
 
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
 
