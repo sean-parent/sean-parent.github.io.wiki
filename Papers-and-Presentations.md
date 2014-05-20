@@ -3,7 +3,7 @@ Date 2014-05-14
 
 Title: Goal: Implement Complete & Efficient Types
 
-Abstract:
+Abstract: The C++ Seasoning talk presented at GoingNative 2013 centered on 3 goals for better code. This talk provides foundational material on types, references, and basis operations. We'll look at how the definition of type, and physical nature of the machine, leads to the conclusion that all types are regular and why implementing complete types is a worthy goal.
 
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
