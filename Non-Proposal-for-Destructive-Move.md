@@ -1,0 +1,137 @@
+[This is off-the-top-of-my-head ruminations on what a destructive move addition might look like for C++1z. I do realize that there are likely many issues here that I'm missing.]
+
+### Basis Operation
+
+An efficient basis operation for move is a destructive-move-constructor (dmove). We want such an operation to be known by the compiler so it can be used implicitly (see below for when it is used). I would propose the following syntax:
+
+```cpp
+class some_class {
+  public:
+    ~some_class(some_class&& source);
+};
+```
+
+The dmove operation must not throw an exception (throwing an exception from a dmove would be undefined behavior). The default implementation dmoves all members. There is no default if the members are not dmovable. dmoving a POD type is a simple copy.
+
+The dmove operation leaves the source in a destructed state, as raw memory. The semantics of dmove are that the constructed object will contain the prior value of the source object.
+
+### implicit invocation
+
+When constructing a value from an rvalue of a class with a dmove, the compiler will invoke the dmove operation or elide the operation entirely.
+
+```cpp
+some_type f();
+
+some_type x = f(); // will invoke dmove or elide
+```
+Returning a local variable, or passed-by-value argument, or passed-by-rvalue-reference arugment with a dmove from a function will either invoke dmove or elide the operation entirely.
+
+```cpp
+some_type f() {
+   some_type result;
+   //...
+   return result; // will invoke dmove or elide 
+}
+```
+
+If the last reference, other than being assigned to, to a local variable, or passed-by-value argument, or passed-by-rvalue-reference argument, is a copy operation which is reachable along all code paths, except via exceptions, through the function, then the copy operation is replaced with a dmove operation. Note that this is a change to the destruction order of local variables.
+
+Assigning to a local variable that has been implicitly moved from will recreate the object as if by using placement new.
+
+```cpp
+class example {
+    some_type member;
+  public:
+    example(some_type x) : member(x) // dmove invoked
+    { }
+};
+
+void f1() {
+   some_type x;
+   //... does not contain any return statements
+   some_type y = x; // y dmove invoked, x is now destructed
+}
+
+void f2() {
+   some_type x;
+   //... does not contain any return statements
+   if (p) {
+      some_type y = x; // copy invoked, even though no further references to x
+   }
+}
+
+void f3() {
+   some_type x;
+   //... does not contain any return statements
+   some_type y = x; // y dmove invoked, x is now destructed
+   x = f(); // x is constructed with dmove from result of f() - dmove may be elided
+}
+```
+
+### assignment
+
+dmove assignment is achieved by having an assignment operation that passes by value:
+
+```cpp
+class some_class {
+  public:
+    ~some_class(some_class&& source);
+    some_class& operator=(some_class source);
+};
+```
+When a class has a dmove constructor, a default assignment operator is provide which is pass by value and explicit dmove assigns all members followed by an explicit tombstone of source.
+
+### explicit tombstones
+
+Anyplace where an implicit dmove operation may be used, an explicit tombstone may be used that causes the object to cease to exist, as if it had been destructed, without invoke a destructor or a dmove. The primary use of a tombstone is when a value has been piecewise destructed (such as through assignment) and the remaining shell of an object needs to be marked as dead.
+
+Whatever the language mechanism, I'd recommend a function, such as std::kill(), be used to denote a tombstone. For example:
+
+```cpp
+some_type& operator=(some_type x) {
+    member1 = move_unsafe(x.member1);
+    member2 = move_unsafe(x.member2);
+    kill(x); // x is now dead and won't be destructed
+}
+```
+
+### explicit invocation with rvalue cast
+
+Because of the above rules, the need to explicitly invoke a dmove is much more rare than with explicit moves.
+
+An rvalue reference cast, such as the existing std::move(), may cause the invocation of the dmove operation, however, this will leave the source object in a destructed state.
+
+For compatibility, std::move() should be redefined to be equivalent to a dmove followed by default construction of the moved from object when the moved from object is not an rvalue. To be backward compatible with the existing move, a type providing a dmove operation must also supply a default ctor.
+
+This definition of std::move allows existing code to remain unchanged. For example an existing swap() implementation would do this:
+
+```cpp
+template <class T>
+void swap(T& x, T& y) {
+   T tmp = move(x); // dmove of x, followed by default construction of x
+   x = move(y); // dmove of y, followed by default construction of y
+   y = move(tmp); // dmove of tmp into y, followed by default construction of tmp.
+}
+```
+
+[Code that currently uses rvalue casts directly, rather than going through std::move() may silently break in the presence of a dmove type. - I do not currently have a solution to this issue nor do have I done any research to scope the size of the issue though searching for explicit rvalue casts in code should be simple.]
+
+A new operation, std::move_unsafe(), is introduced that does an rvalue cast for dmove types. [Open issue, it could be defined to do a move followed by a destruction for non dmove types. More experience is needed here.]
+
+Using this we can define an efficient swap. Note that the unsafe operations are only needed for the non-local variables.
+
+```cpp
+template <class T>
+void swap(T& x, T& y) {
+   T tmp = move_unsafe(x);
+   new (&x) T(unsafe_move(y));
+   new (&y) T(tmp);
+}
+```
+In a similar way, unsafe_move() can be used for the other permutation algorithms, and for data structure operations such as resizing, or inserting into, a vector.
+
+### dmove only types
+
+A dmove type with copy constructor, is a dmove only type. Such a type can still be passed by value, returned from a function, or assigned to, so long as the operation is one of the required implicit dmove operations.
+
+A dmove only type is more restrictive than a move only type, but also safer since it cannot be referenced after having been moved from.
