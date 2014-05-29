@@ -1,6 +1,6 @@
 1) Move is inherently an unsafe operation - it violates object invariants and that's okay. The only operations you can rely on, in general, after a move is assign-to, and destruct.
 
-2) std::move is inneficint - to illustrate I showed a destructive move, which does gain up to about a 15% performance advantage over the existing std::move.
+2) std::move is inefficient - to illustrate I showed a destructive move, which does gain up to about a 15% performance advantage over the existing std::move.
 
 The disagreement with Eric was over the semantics of (1) - should the requirements of move() be allowed to violate the invariants of the class, leaving the moved from object in a partially formed state (see EoP for definition). Or must move() leave the invariants intact (somewhat a semantic argument over invariants, which I define to mean "valid representation of a value" - if you view my defintion as "weakening" the invariants, you still have to define how far they can be relaxed - the algorithmic requirment is "you must be able to assign to and destruct the moved from object."
 
