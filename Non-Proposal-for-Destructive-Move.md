@@ -146,3 +146,7 @@ Passing arguments by rvalue reference presents a dilemma. There are two possible
 Option 1 has many issues with backward compatibility, and may run into aliasing issues as well. It also has trouble with perfect forwarding where the forwarding call may not be forwarding the rvalue to a consuming call.
 
 Because of those drawbacks, I believe option 2 is the only viable option. Generally, since sink values should be passed by value the need for passing by rvalue reference should be rare, however, it does mean that perfect forwarding will not be "perfect", though no worse than it is today, but will require the object either also have a move-ctor or a default-ctor to simulate the current move semantics.
+
+### acknowledgements
+
+Alex Stepanov first proposed to me the idea of a "move destructor", but neither of us saw a way to make it work within the language. Alex and Paul McJones defined _partial formed_ object states in Elements of Programming (section 1.5) as the requirements for a default constructed type. Over the last decade, several people have influenced my thinking on moving object, especially Dave Abrahams, Howard Hinnant, and Andrei Alexandrescu. Matt Calabrese provided a critique of this post here <https://github.com/mcalabrese/cpp-stuff/wiki/std::move-Is-Not-Destructive-Move> which was helpful in simplifying and refining this non-proposal. 
