@@ -1,6 +1,6 @@
 [This is off-the-top-of-my-head ruminations on what a destructive move addition might look like for C++1z. I do realize that there are likely many issues here that I'm missing.]
 
-### Basis Operation
+### basis operation
 
 An efficient basis operation for move is a destructive-move-constructor (dmove). We want such an operation to be known by the compiler so it can be used implicitly (see below for when it is used). I would propose the following syntax:
 
@@ -24,7 +24,7 @@ some_type f();
 
 some_type x = f(); // will invoke dmove or elide
 ```
-Returning a local variable, or passed-by-value argument, or passed-by-rvalue-reference arugment with a dmove from a function will either invoke dmove or elide the operation entirely.
+Returning a local variable, or passed-by-value argument, with a dmove from a function will either invoke dmove or elide the operation entirely.
 
 ```cpp
 some_type f() {
@@ -34,7 +34,7 @@ some_type f() {
 }
 ```
 
-If the last reference, other than being assigned to, to a local variable, or passed-by-value argument, or passed-by-rvalue-reference argument, is a copy operation which is reachable along all code paths, except via exceptions, through the function, then the copy operation is replaced with a dmove operation. Note that this is a change to the destruction order of local variables.
+If the last reference, other than being assigned to, to a local variable, or passed-by-value argument, is a copy operation which is reachable along all code paths, except via exceptions, through the function, then the copy operation is replaced with a dmove operation. Note that this is a change to the destruction order of local variables.
 
 Assigning to a local variable that has been implicitly moved from will recreate the object as if by using placement new.
 
@@ -135,3 +135,14 @@ In a similar way, unsafe_move() can be used for the other permutation algorithms
 A dmove type with copy constructor, is a dmove only type. Such a type can still be passed by value, returned from a function, or assigned to, so long as the operation is one of the required implicit dmove operations.
 
 A dmove only type is more restrictive than a move only type, but also safer since it cannot be referenced after having been moved from.
+
+### rvalue references and perfect forwarding
+
+Passing arguments by rvalue reference presents a dilemma. There are two possible approaches:
+
+1) The compiler assumes anytime a dmoveable value is passed as an rvalue reference it will be consumed.
+2) The compiler treats dmoveable values as it does other values, and a consuming function must leave it in a destructible state.
+
+Option 1 has many issues with backward compatibility, and may run into aliasing issues as well. It also has trouble with perfect forwarding where the forwarding call may not be forwarding the rvalue to a consuming call.
+
+Because of those drawbacks, I believe option 2 is the only viable option. Generally, since sink values should be passed by value the case should be rare, however, it does mean that perfect forwarding will not be "perfect", though no worse than it is today, but will require the object either also have a move-ctor or a default-ctor to simulate the current move semantics.
