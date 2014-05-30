@@ -34,9 +34,7 @@ some_type f() {
 }
 ```
 
-If the last reference, other than being assigned to, to a local variable, or passed-by-value argument, is a copy operation which is reachable along all code paths, except via exceptions, through the function, then the copy operation is replaced with a dmove operation. Note that this is a change to the destruction order of local variables.
-
-Assigning to a local variable that has been implicitly moved from will recreate the object as if by using placement new.
+If the last reference to a local variable, or passed-by-value argument, is a copy operation which is reachable along all code paths, except via exceptions, through the function, then the copy operation is replaced with a dmove operation. Note that this is a change to the destruction order of local variables.
 
 ```cpp
 class example {
@@ -60,17 +58,11 @@ void f2() {
    }
 }
 
-void f3() {
-   some_type x;
-   //... does not contain any return statements
-   some_type y = x; // y dmove invoked, x is now destructed
-   x = f(); // x is constructed with dmove from result of f() - dmove may be elided
-}
 ```
 
 ### assignment
 
-dmove assignment is achieved by having an assignment operation that passes by value:
+dmove assignment is achieved by having an assignment operation that passes by value and is assumed and required to be noexcept.
 
 ```cpp
 class some_class {
@@ -79,7 +71,11 @@ class some_class {
     some_class& operator=(some_class source);
 };
 ```
-When a class has a dmove constructor, a default assignment operator is provide which is pass by value and explicit dmove assigns all members followed by an explicit tombstone of source.
+When a class has a dmove constructor, a default assignment operator is provide which is pass by value and noexcept. The default implementation is equivalent to:
+
+```cpp
+    some_class& operator=(some_class source) noexcept {[cont]
+```
 
 ### explicit tombstones
 
