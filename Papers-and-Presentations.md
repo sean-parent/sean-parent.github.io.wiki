@@ -1,3 +1,15 @@
+Date 2015-02-27
+
+Title: Better Code: Concurrency
+
+Abstract: Despite all of the recent interest, concurrency in standard C++ is still barely in its infancy. This talk uses the primitives supplied by C++14 to build a simple, reference, implementation of a task system. The goal is to learn to write software that doesn’t wait.
+
+Notes: This is a draft version of the talk I will be giving at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). After the talk I will update the slides and include example code. I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/). A video of that presentation is available [here](http://youtu.be/BngVqHzOFX8).
+
+*  [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
+*  [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
+
+***
 
 Date 2014-05-14
 
@@ -5,7 +17,7 @@ Title: Goal: Implement Complete & Efficient Types
 
 Abstract: The C++ Seasoning talk presented at GoingNative 2013 centered on 3 goals for better code. This talk provides foundational material on types, references, and basis operations. We'll look at how the definition of type, and physical nature of the machine, leads to the conclusion that all types are regular and why implementing complete types is a worthy goal.
 
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
+*    [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
 
 ***
