@@ -1,8 +1,13 @@
-Date 2015-02-27
+Date: 2105-04-21, 2015-02-27
 
 Title: Better Code: Concurrency
 
 Abstract: Despite all of the recent interest, concurrency in standard C++ is still barely in its infancy. This talk uses the primitives supplied by C++14 to build a simple, reference, implementation of a task system. The goal is to learn to write software that doesn’t wait.
+
+Notes: This is the version of the talk presented at the [Bay Area C++ User Group Meeting](http://www.meetup.com/SF-Bay-Area-Cpp/events/221680178/).
+
+*   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
+*   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
 
 Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/). A video of that presentation is available [here](http://youtu.be/BngVqHzOFX8).
 
@@ -12,7 +17,7 @@ Notes: This is the version of the talk I presented at the [C++ Russia Conference
 
 ***
 
-Date 2014-05-14
+Date: 2014-05-14
 
 Title: Goal: Implement Complete & Efficient Types
 
