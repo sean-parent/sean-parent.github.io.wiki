@@ -1,3 +1,19 @@
+Date: 2015-09-23
+
+Title: Better Code: Data Structures
+
+Abstract: The standard library containers are often both misused and underused. 
+Instead of creating new containers, applications are often structured with 
+incidental data structures composed of objects referencing other object. 
+This talk looks at some of the ways the standard containers can be better 
+utilized and how creating (or using non-standard library) containers can 
+greatly simplify code. The goal is no incidental data structures. 
+
+*   [PDF](presentations/2015-09-23-data-structures/data-structures.pdf)
+*   [Keynote](presentations/2015-09-23-data-structures/data-structures.key)
+
+***
+
 Date: 2105-04-21, 2015-02-27
 
 Title: Better Code: Concurrency
