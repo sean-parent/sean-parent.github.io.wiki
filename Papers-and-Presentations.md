@@ -7,8 +7,11 @@ Instead of creating new containers, applications are often structured with
 incidental data structures composed of objects referencing other object. 
 This talk looks at some of the ways the standard containers can be better 
 utilized and how creating (or using non-standard library) containers can 
-greatly simplify code. The goal is no incidental data structures. 
+greatly simplify code. The goal is no incidental data structures.
 
+Notes: This is the version of the talk presented at [CppCon 2015](http://cppcon.org/).
+
+*   [Video](https://www.youtube.com/watch?v=sWgDk-o-6ZE)
 *   [PDF](presentations/2015-09-23-data-structures/data-structures.pdf)
 *   [Keynote](presentations/2015-09-23-data-structures/data-structures.key)
 
@@ -25,8 +28,9 @@ Notes: This is the version of the talk presented at the [Bay Area C++ User Group
 *   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
 *   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
 
-Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/). A video of that presentation is available [here](http://youtu.be/BngVqHzOFX8).
+Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
 
+*   [Video](http://youtu.be/BngVqHzOFX8)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency-talk.cpp)
@@ -50,8 +54,10 @@ Title: C++ Seasoning
 
 Abstract: A look at many of the new features in C++ and a couple of old features you may not have known about. With the goal of correctness in mind, we'll see how to utilize these features to create simple, clear, and beautiful code. Just a little pinch can really spice things up.
 
-Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. The talk is also known as "3 Goals for Better Code." A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning). This version contains an expanded ending to the polymorphism code, starting on page 179 of the PDF, and some optional slides that did not make that talk. The extended version of the talk was also given at A9 and is available [here](https://www.youtube.com/watch?v=IzNtM038JuI). 
+Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally given at GoingNative 2013. The talk is also known as "3 Goals for Better Code." This version contains an expanded ending to the polymorphism code, starting on page 179 of the PDF, and some optional slides that did not make that talk. The extended version of the talk was also given at A9.
 
+*   [Video](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning)
+*   [Video (extended)](https://www.youtube.com/watch?v=IzNtM038JuI)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
 
 ***
@@ -62,7 +68,9 @@ Title: Inheritance Is The Base Class of Evil
 
 Abstract: Implementing non-intrusive runtime polymorphic objects with value-semantics, and multiple-undo in 20 minutes.
 
-Notes: A video of the GoingNative talk can be found at [Channel 9](http://channel9.msdn.com/Events/GoingNative/2013/Inheritance-Is-The-Base-Class-of-Evil). This is an abbreviated version of the Value Semantics and Concept-based Polymorphism talk linked to below.
+Notes: This is an abbreviated version of the Value Semantics and Concept-based Polymorphism talk linked to below given at GoingNative 2013.
+
+*   [Video](http://channel9.msdn.com/Events/GoingNative/2013/Inheritance-Is-The-Base-Class-of-Evil).
 
 ***
 
