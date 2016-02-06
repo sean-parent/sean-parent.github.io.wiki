@@ -32,7 +32,7 @@ Notes: This is the version of the talk presented at [CppCon 2015](http://cppcon.
 
 ***
 
-Date: 2105-04-21, 2015-02-27
+Date: 2015-04-21, 2015-02-27
 
 **Title: Better Code: Concurrency**
 
