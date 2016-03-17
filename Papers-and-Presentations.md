@@ -40,12 +40,13 @@ Abstract: Despite all of the recent interest, concurrency in standard C++ is sti
 
 Notes: This is the version of the talk presented at the [Bay Area C++ User Group Meeting](http://www.meetup.com/SF-Bay-Area-Cpp/events/221680178/).
 
+*   [Video](http://youtu.be/BngVqHzOFX8)
 *   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
 *   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
 
 Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
 
-*   [Video](http://youtu.be/BngVqHzOFX8)
+*   [Video](http://youtu.be/IYmoz7e1L5c)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
 *   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency-talk.cpp)
