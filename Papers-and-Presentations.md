@@ -43,7 +43,7 @@ Notes: This is the version of the talk presented at the [Bay Area C++ User Group
 *   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
 *   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
 
-Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
+Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015 (1)](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter (2)](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
 
 *   [Video (1)](http://youtu.be/IYmoz7e1L5c)
 *   [Video (2)](http://youtu.be/BngVqHzOFX8)
