@@ -17,11 +17,11 @@ Date: 2015-09-23
 
 **Title: Better Code: Data Structures**
 
-Abstract: The standard library containers are often both misused and underused. 
-Instead of creating new containers, applications are often structured with 
-incidental data structures composed of objects referencing other object. 
-This talk looks at some of the ways the standard containers can be better 
-utilized and how creating (or using non-standard library) containers can 
+Abstract: The standard library containers are often both misused and underused.
+Instead of creating new containers, applications are often structured with
+incidental data structures composed of objects referencing other object.
+This talk looks at some of the ways the standard containers can be better
+utilized and how creating (or using non-standard library) containers can
 greatly simplify code. The goal is no incidental data structures.
 
 Notes: This is the version of the talk presented at [CppCon 2015](http://cppcon.org/).
@@ -75,6 +75,7 @@ Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally g
 *   [Video](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning)
 *   [Video (extended)](https://www.youtube.com/watch?v=IzNtM038JuI)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.key)
 
 ***
 
@@ -90,7 +91,7 @@ Notes: This is an abbreviated version of the Value Semantics and Concept-based P
 
 ***
 
-Date: 2013-09-06  
+Date: 2013-09-06
 Updated: 2013-09-24
 
 **Title: Value Semantics and Concept-based Polymorphism**
