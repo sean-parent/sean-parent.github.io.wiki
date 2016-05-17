@@ -1,3 +1,31 @@
+Data: 2016-07-18
+
+**Title: One Way to Select Many**
+
+Authors: Jaakko Järvi, Sean Parent
+
+Abstract: Selecting items from a collection is one of the most common tasks users perform with graphical user interfaces. Practically every application supports this task with a selection feature different from that of any other application. Defects are common, especially in manipulating selections of non-adjacent elements, and flexible selection features are often missing when they would clearly be useful. As a consequence, user effort is wasted. The loss of productivity is experienced in small doses, but all computer users are impacted. The undesirable state of support for multi-element selection prevails because the same selection features are redesigned and reimplemented repeat- edly. This article seeks to establish common abstractions for multi-selection. It gives generic but precise meanings to selection operations and makes multi-selection reusable; a JavaScript implementation is described. Application vendors benefit because of reduced development effort. Users benefit because correct and consistent multi-selection becomes available in more contexts.
+
+Notes: Paper to be presented at [ECOOP 2016](http://2016.ecoop.org/program/program-ecoop-2016#modal-phid_408b82be875f9bc0a558f5b9183620ba)
+
+*   [PDF](papers/2016-07-18-ecoop/ecoop16-final28.pdf)
+*   [Example Library](http://hotdrink.github.io/multiselectjs/)
+
+***
+
+Date: 2016-05-16
+
+**Title: Better Code**
+
+Abstract: The process of improving an existing body of code can be very challenging. In this talk I'll offer a concise definition of "good code", inherent tradeoffs in any system, and techniques for approaching a large code base.
+
+Notes: Talk presented as keynote at [C++Now 2016](http://cppnow.org/2016-conference/announcements/2016/03/22/keynote-announced.html) and [ICPC 2016](http://www.program-comprehension.org/icpc16/keynote.html).
+
+*   [PDF](presentations/2016-05-16-better-code/2016-05-16-better-code.pdf)
+*   [Keynote](/presentations/2016-05-16-better-code/2016-05-16-better-code.key)
+
+***
+
 Date: 2015-10-26
 
 **Title: Generating Reactive Programs for Graphical User Interfaces from Multi-way Dataflow Constraint Systems**
