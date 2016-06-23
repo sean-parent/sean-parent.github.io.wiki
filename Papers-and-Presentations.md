@@ -145,7 +145,7 @@ Abstract: A look at how programming languages are failing to keep up with a rapi
 
 ***
 
-Date: 2012-
+Date: 2012-05-17
 
 **Title: Now What? A vignette in 3 parts**
 
