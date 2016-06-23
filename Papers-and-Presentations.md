@@ -142,3 +142,24 @@ Abstract: A look at how programming languages are failing to keep up with a rapi
 
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.key)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.pdf)
+
+***
+
+Date: 2012-
+
+**Title: Now What? A vignette in 3 parts**
+
+Abstract:  
+_Part 1: Beauty_  
+C++ has seen a resurgence in usage as efficiency has come to dominate costs. Yet many still hold their nose as they move to C++. It can be a frightening transition for a programmer coming from Java, JavaScript, or Python. As a community we need to leverage the tools provided by C++11 to write beautiful, efficient, code.
+
+_Part 2: Truth_  
+On modern hardware, straight C++ code gives you access to just 0.25% of the available performance on the machine. With C++11 we unlock only a little more with thread support. One of the largest challenges for the language and libraries going forward will be how to get at the other 99.75% of the machine.
+
+_Part 3: Goodness_  
+A plethora of networked devices is changing the software landscape. The infrastructure of the internet is fading into the background and increasingly customers are expecting all of their information, available on all their devices, instantly. What impact do such systems have on how we architect and write software? What is the role C++ will play in this new world.
+
+
+*   [Video](https://youtu.be/iGenpw2NeKQ)
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.key)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.pdf)
