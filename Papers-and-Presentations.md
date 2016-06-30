@@ -21,6 +21,7 @@ Abstract: The process of improving an existing body of code can be very challeng
 
 Notes: Talk presented as keynote at [C++Now 2016](http://cppnow.org/2016-conference/announcements/2016/03/22/keynote-announced.html) and [ICPC 2016](http://www.program-comprehension.org/icpc16/keynote.html).
 
+*   [C++Now 2016 Video](https://youtu.be/giNtMitSdfQ)
 *   [PDF](presentations/2016-05-16-better-code/2016-05-16-better-code.pdf)
 *   [Keynote](/presentations/2016-05-16-better-code/2016-05-16-better-code.key)
 
