@@ -164,3 +164,7 @@ A plethora of networked devices is changing the software landscape. The infrastr
 *   [Video](https://youtu.be/iGenpw2NeKQ)
 *   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.key)
 *   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.pdf)
+
+***
+
+Some of my older papers and presentation can be found [here](https://stlab.adobe.com/wiki/index.php/Papers_and_Presentations).
