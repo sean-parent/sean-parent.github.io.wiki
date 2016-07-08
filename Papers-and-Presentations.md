@@ -1,3 +1,13 @@
+Date: 2016-08-06
+
+**Title: An interview with Sean Parent**
+
+Abstract: Jens Weller from [Meeting C++](http://meetingcpp.com) interviewed me following my C++Now keynote.
+
+*   [Link](http://meetingcpp.com/index.php/br/items/interview-with-sean-parent.html)
+
+***
+
 Data: 2016-07-18
 
 **Title: One Way to Select Many**
