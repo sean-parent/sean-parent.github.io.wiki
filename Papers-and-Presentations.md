@@ -1,3 +1,53 @@
+Date: 2016-08-08, 2015-09-23
+
+**Title: Better Code: Data Structures**
+
+Abstract: The standard library containers are often both misused and underused.
+Instead of creating new containers, applications are often structured with
+incidental data structures composed of objects referencing other object.
+This talk looks at some of the ways the standard containers can be better
+utilized and how creating (or using non-standard library) containers can
+greatly simplify code. The goal is no incidental data structures.
+
+Notes: This is the version of the talk presented at Bloomberg.
+
+*   [PDF](presentations/2016-08-08-data-structures/2016-08-08-data-structures.pdf)
+*   [Keynote](presentations/2016-08-08-data-structures/2016-08-08-data-structures.key)
+
+Notes: This is the version of the talk presented at [CppCon 2015](http://cppcon.org/).
+
+*   [Video](https://www.youtube.com/watch?v=sWgDk-o-6ZE)
+*   [PDF](presentations/2015-09-23-data-structures/data-structures.pdf)
+*   [Keynote](presentations/2015-09-23-data-structures/data-structures.key)
+
+***
+
+Date: 2016-08-08, 2015-04-21, 2015-02-27
+
+**Title: Better Code: Concurrency**
+
+Abstract: Despite all of the recent interest, concurrency in standard C++ is still barely in its infancy. This talk uses the primitives supplied by C++14 to build a simple, reference, implementation of a task system. The goal is to learn to write software that doesn’t wait.
+
+Notes: This is the version of the talk presented at Bloomberg.
+
+*   [PDF](presentations/2016-08-08-concurrency/2016-08-08-concurrency.pdf)
+*   [Keynote](presentations/2016-08-08-concurrency/2016-08-08-concurrency.key)
+
+Notes: This is the version of the talk presented at the [Bay Area C++ User Group Meeting](http://www.meetup.com/SF-Bay-Area-Cpp/events/221680178/).
+
+*   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
+*   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
+
+Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015 (1)](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter (2)](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
+
+*   [Video (1)](http://youtu.be/IYmoz7e1L5c)
+*   [Video (2)](http://youtu.be/BngVqHzOFX8)
+*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
+*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
+*   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency-talk.cpp)
+
+***
+
 Data: 2016-07-18
 
 **Title: One Way to Select Many**
@@ -38,46 +88,6 @@ Notes: Paper presented at [GPCE 2015](http://2015.gpce.org/event/gpce2015-genera
 
 *   [PDF](papers/2015-10-26-gpce/gpce15main-mainid43-p-e08bb9a-25371M-final.pdf)
 *   [ACM Citation](http://dl.acm.org/citation.cfm?id=2814207)
-
-***
-
-Date: 2015-09-23
-
-**Title: Better Code: Data Structures**
-
-Abstract: The standard library containers are often both misused and underused.
-Instead of creating new containers, applications are often structured with
-incidental data structures composed of objects referencing other object.
-This talk looks at some of the ways the standard containers can be better
-utilized and how creating (or using non-standard library) containers can
-greatly simplify code. The goal is no incidental data structures.
-
-Notes: This is the version of the talk presented at [CppCon 2015](http://cppcon.org/).
-
-*   [Video](https://www.youtube.com/watch?v=sWgDk-o-6ZE)
-*   [PDF](presentations/2015-09-23-data-structures/data-structures.pdf)
-*   [Keynote](presentations/2015-09-23-data-structures/data-structures.key)
-
-***
-
-Date: 2015-04-21, 2015-02-27
-
-**Title: Better Code: Concurrency**
-
-Abstract: Despite all of the recent interest, concurrency in standard C++ is still barely in its infancy. This talk uses the primitives supplied by C++14 to build a simple, reference, implementation of a task system. The goal is to learn to write software that doesn’t wait.
-
-Notes: This is the version of the talk presented at the [Bay Area C++ User Group Meeting](http://www.meetup.com/SF-Bay-Area-Cpp/events/221680178/).
-
-*   [PDF](presentations/2015-04-21-concurrency/concurrency.pdf)
-*   [Keynote](presentations/2015-04-21-concurrency/concurrency.key)
-
-Notes: This is the version of the talk I presented at the [C++ Russia Conference, 2015 (1)](http://cpp-russia.ru/). I presented an earlier draft at the [ACCU, Silicon Valley Chapter (2)](http://www.meetup.com/SFBay-Association-of-C-C-Users/).
-
-*   [Video (1)](http://youtu.be/IYmoz7e1L5c)
-*   [Video (2)](http://youtu.be/BngVqHzOFX8)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
-*   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency-talk.cpp)
 
 ***
 
@@ -149,14 +159,14 @@ Date: 2012-
 
 **Title: Now What? A vignette in 3 parts**
 
-Abstract:  
-_Part 1: Beauty_  
+Abstract:
+_Part 1: Beauty_
 C++ has seen a resurgence in usage as efficiency has come to dominate costs. Yet many still hold their nose as they move to C++. It can be a frightening transition for a programmer coming from Java, JavaScript, or Python. As a community we need to leverage the tools provided by C++11 to write beautiful, efficient, code.
 
-_Part 2: Truth_  
+_Part 2: Truth_
 On modern hardware, straight C++ code gives you access to just 0.25% of the available performance on the machine. With C++11 we unlock only a little more with thread support. One of the largest challenges for the language and libraries going forward will be how to get at the other 99.75% of the machine.
 
-_Part 3: Goodness_  
+_Part 3: Goodness_
 A plethora of networked devices is changing the software landscape. The infrastructure of the internet is fading into the background and increasingly customers are expecting all of their information, available on all their devices, instantly. What impact do such systems have on how we architect and write software? What is the role C++ will play in this new world.
 
 
