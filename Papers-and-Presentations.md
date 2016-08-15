@@ -42,9 +42,19 @@ Notes: This is the version of the talk I presented at the [C++ Russia Conference
 
 *   [Video (1)](http://youtu.be/IYmoz7e1L5c)
 *   [Video (2)](http://youtu.be/BngVqHzOFX8)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.pdf)
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency.key)
-*   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2015-02-27-concurrency/concurrency-talk.cpp)
+*   [PDF](presentations/2015-02-27-concurrency/concurrency.pdf)
+*   [Keynote](presentations/2015-02-27-concurrency/concurrency.key)
+*   [C++ Source](presentations/2015-02-27-concurrency/concurrency-talk.cpp)
+
+***
+
+Date: 2016-08-06
+
+**Title: An interview with Sean Parent**
+
+Abstract: Jens Weller from [Meeting C++](http://meetingcpp.com) interviewed me following my C++Now keynote.
+
+*   [Link](http://meetingcpp.com/index.php/br/items/interview-with-sean-parent.html)
 
 ***
 
@@ -71,6 +81,7 @@ Abstract: The process of improving an existing body of code can be very challeng
 
 Notes: Talk presented as keynote at [C++Now 2016](http://cppnow.org/2016-conference/announcements/2016/03/22/keynote-announced.html) and [ICPC 2016](http://www.program-comprehension.org/icpc16/keynote.html).
 
+*   [C++Now 2016 Video](https://youtu.be/giNtMitSdfQ)
 *   [PDF](presentations/2016-05-16-better-code/2016-05-16-better-code.pdf)
 *   [Keynote](/presentations/2016-05-16-better-code/2016-05-16-better-code.key)
 
@@ -98,8 +109,8 @@ Date: 2014-05-14
 Abstract: The C++ Seasoning talk presented at GoingNative 2013 centered on 3 goals for better code. This talk provides foundational material on types, references, and basis operations. We'll look at how the definition of type, and physical nature of the machine, leads to the conclusion that all types are regular and why implementing complete types is a worthy goal.
 
 *   [Video](https://youtu.be/mYrbivnruYw)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
+*   [PDF](presentations/2014-04-14-goal-complete-types/goal-complete-types.pdf)
+*   [Keynote](presentations/2014-04-14-goal-complete-types/goal-complete-types.key)
 
 ***
 
@@ -113,8 +124,8 @@ Notes: This is the ACCU, Silicon Valley Chapter version of the talk originally g
 
 *   [Video](http://channel9.msdn.com/Events/GoingNative/2013/Cpp-Seasoning)
 *   [Video (extended)](https://www.youtube.com/watch?v=IzNtM038JuI)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-11-cpp-seasoning/cpp-seasoning.key)
+*   [PDF](presentations/2013-09-11-cpp-seasoning/cpp-seasoning.pdf)
+*   [Keynote](presentations/2013-09-11-cpp-seasoning/cpp-seasoning.key)
 
 ***
 
@@ -137,10 +148,10 @@ Updated: 2013-09-24
 
 Abstract: This talk explains why (and how) to implement polymorphism without inheritance in C++. The talk contains many C++ tips and techniques, including many new features from C++11. During the course of that talk a key feature from Photoshop will be demonstrated and implemented.
 
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value-semantics/value-semantics.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-24-value-semantics/value-semantics.pdf)
-*   [C++ Source](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-06-value_semantics/value-semantics.cpp)
-*   [C++ Source (unique_ptr version)](/sean-parent/sean-parent.github.com/wiki/presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
+*   [Keynote](presentations/2013-09-24-value-semantics/value-semantics.key)
+*   [PDF](presentations/2013-09-24-value-semantics/value-semantics.pdf)
+*   [C++ Source](presentations/2013-03-06-value_semantics/value-semantics.cpp)
+*   [C++ Source (unique_ptr version)](presentations/2013-09-06-inheritance/value-semantics-unique.cpp)
 
 ***
 
@@ -150,12 +161,12 @@ Date: 2013-03-05
 
 Abstract: A look at how programming languages are failing to keep up with a rapidly changing hardware and business landscape. Not long ago it was clear to everyone that because of the rate at which clock speeds were doubling the industry should be optimizing for programmer productivity and let the hardware solve the performance issues. More recently both the dynamics of hardware and the business landscape have thrown these assumptions out the window and left a large vacuum in the programming language landscape. This talk takes a looks at how much things have changed and how a reset in our approach is needed.
 
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2013-03-05-language-delay/language-delay.pdf)
+*   [Keynote](presentations/2013-03-05-language-delay/language-delay.key)
+*   [PDF](presentations/2013-03-05-language-delay/language-delay.pdf)
 
 ***
 
-Date: 2012-
+Date: 2012-05-17
 
 **Title: Now What? A vignette in 3 parts**
 
@@ -171,5 +182,9 @@ A plethora of networked devices is changing the software landscape. The infrastr
 
 
 *   [Video](https://youtu.be/iGenpw2NeKQ)
-*   [Keynote](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.key)
-*   [PDF](/sean-parent/sean-parent.github.com/wiki/presentations/2012-05-17-now-what/now-what.pdf)
+*   [Keynote](presentations/2012-05-17-now-what/now-what.key)
+*   [PDF](presentations/2012-05-17-now-what/now-what.pdf)
+
+***
+
+Some of my older papers and presentation can be found [here](https://stlab.adobe.com/wiki/index.php/Papers_and_Presentations).
