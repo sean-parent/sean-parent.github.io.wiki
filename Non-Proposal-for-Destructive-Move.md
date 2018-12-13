@@ -13,7 +13,7 @@ class some_class {
 
 The dmove operation must not throw an exception (throwing an exception from a dmove would be undefined behavior). The default implementation dmoves all members. There is no default if the members are not dmovable. dmoving a POD type is a simple copy.
 
-The dmove operation leaves the source in a destructed state, as raw memory. The semantics of dmove are that the constructed object will contain the prior value of the source object.
+The dmove operation leaves the source in a destructed state, as raw memory. The semantics of dmove is that the constructed object will contain the prior value of the source object.
 
 ### implicit invocation
 
@@ -83,13 +83,13 @@ When a class has a dmove constructor, a default assignment operator is provide w
 
 ### explicit invocation with rvalue cast
 
-Because of the above rules, the need to explicitly invoke a dmove is much more rare than with explicit moves.
+Because of the above rules, the need to explicitly invoke a dmove is much rarer than with explicit moves.
 
 An rvalue reference cast, such as the existing std::move(), may cause the invocation of the dmove operation, however, this will leave the source object in a destructed state.
 
 For compatibility, std::move() should be redefined to be equivalent to a dmove followed by default construction of the moved from object when the moved from object is not an rvalue. To be backward compatible with the existing move, a type providing a dmove operation must also supply a default ctor. The default ctor need only to leave the object in a partially formed state.
 
-This definition of std::move allows existing code to remain unchanged. For example an existing swap() implementation would do this:
+This definition of std::move allows existing code to remain unchanged. For example, an existing swap() implementation would do this:
 
 ```cpp
 template <class T>
@@ -102,7 +102,7 @@ void swap(T& x, T& y) {
 
 [Code that currently uses rvalue casts directly, rather than going through std::move() may silently break in the presence of a dmove type. - I do not currently have a solution to this issue nor have I done any research to scope the size of the issue though searching for explicit rvalue casts in code should be simple.]
 
-A new operation, std::move_unsafe(), is introduced that does an rvalue cast for dmove types. [Open issue, it could be defined to do a move followed by a destruction for non dmove types. More experience is needed here.]
+A new operation, std::move_unsafe(), is introduced that does an rvalue cast for dmove types. [Open issue, it could be defined to do a move followed by a destruction for non-dmove types. More experience is needed here.]
 
 Using this we can define an efficient swap. Note that the unsafe operations are only needed for the non-local variables.
 
@@ -132,18 +132,18 @@ In a similar way, move_unsafe() can be used for the other permutation algorithms
 
 ### dmove only types
 
-A dmove type with copy constructor, is a dmove only type. Such a type can still be passed by value, returned from a function, or assigned to, so long as the operation is one of the required implicit dmove operations.
+A dmove type with a copy constructor, is a dmove only type. Such a type can still be passed by value, returned from a function, or assigned to, so long as the operation is one of the required implicit dmove operations.
 
 A dmove only type is more restrictive than a move only type, but also safer since it cannot be referenced after having been implicitly moved from.
 
 ### rvalue references and perfect forwarding
 
-Passing arguments by rvalue reference presents a dilemma. There are two possible approaches:
+Passing arguments by rvalue reference present a dilemma. There are two possible approaches:
 
 1) The compiler assumes anytime a dmoveable value is passed as an rvalue reference it will be consumed.
 2) The compiler treats dmoveable values as it does other values, and a consuming function must leave it in a destructible state.
 
-Option 1 has many issues with backward compatibility, and may run into aliasing issues as well. It also has trouble with perfect forwarding where the forwarding call may not be forwarding the rvalue to a consuming call.
+Option 1 has many issues with backward compatibility and may run into aliasing issues as well. It also has trouble with perfect forwarding where the forwarding call may not be forwarding the rvalue to a consuming call.
 
 Because of those drawbacks, I believe option 2 is the only viable option. Generally, since sink values should be passed by value the need for passing by rvalue reference should be rare, however, it does mean that perfect forwarding will not be "perfect", though no worse than it is today, but will require the object either also have a move-ctor or a default-ctor to simulate the current move semantics.
 
